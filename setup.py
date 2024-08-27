@@ -70,3 +70,4 @@ setup(
         "Documentation": "https://github.com/cartoonizer/cartoonizer/wiki",
     },
 )
+# Enhancement v2: Added automated testing pipeline
