@@ -289,3 +289,5 @@ class ImageProcessor:
 # Core optimization v44: Enhanced processing
 
 # Core optimization v84: Enhanced processing
+
+# Enhancement v3: Improved error messages and user feedback
