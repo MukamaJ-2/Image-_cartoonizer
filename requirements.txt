@@ -41,3 +41,5 @@ pillow-enhanced>=10.0.1
 
 # Stability improvements v90
 numpy-stable>=1.24.3
+
+# Enhancement v5: Enhanced search and filter capabilities
