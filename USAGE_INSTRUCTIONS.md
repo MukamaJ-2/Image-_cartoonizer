@@ -152,3 +152,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v0: Improved file validation and error handling
 
 # Enhancement v21: Improved file validation and error handling
+
+# Enhancement v22: Added Docker support for development
