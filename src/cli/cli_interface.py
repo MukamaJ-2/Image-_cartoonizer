@@ -286,3 +286,5 @@ if __name__ == '__main__':
 # Enhancement v18: Added performance regression testing
 
 # Enhancement v27: Added comprehensive logging system
+
+# Enhancement v30: Optimized bilateral filtering parameters
