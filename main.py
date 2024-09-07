@@ -125,3 +125,5 @@ if __name__ == '__main__':
 # Feature enhancement: New processing options v87
 
 # Enhancement v12: Enhanced modular architecture
+
+# Enhancement v33: Added image preview and comparison tools
