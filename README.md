@@ -304,3 +304,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v16: Added backup and recovery procedures
 
 # Enhancement v19: Added changelog and version history
+
+# Enhancement v36: Added migration and upgrade tools
