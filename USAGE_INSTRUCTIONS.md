@@ -156,3 +156,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v22: Added Docker support for development
 
 # Enhancement v24: Enhanced user manual and tutorials
+
+# Enhancement v35: Added automated deployment scripts
