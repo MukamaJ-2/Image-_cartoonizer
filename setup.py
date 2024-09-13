@@ -79,3 +79,5 @@ setup(
 # Enhancement v37: Enhanced search and filter capabilities
 
 # Enhancement v43: Improved texture analysis algorithms
+
+# Enhancement v50: Added performance profiling tools
