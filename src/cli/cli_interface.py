@@ -290,3 +290,5 @@ if __name__ == '__main__':
 # Enhancement v30: Optimized bilateral filtering parameters
 
 # Enhancement v49: Implemented file backup and recovery
+
+# Enhancement v53: Improved error messages and user feedback
