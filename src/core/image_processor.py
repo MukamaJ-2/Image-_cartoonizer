@@ -293,3 +293,5 @@ class ImageProcessor:
 # Enhancement v3: Improved error messages and user feedback
 
 # Enhancement v41: Implemented advanced filtering options
+
+# Enhancement v54: Added new cartoonization styles and effects
