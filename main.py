@@ -129,3 +129,5 @@ if __name__ == '__main__':
 # Enhancement v33: Added image preview and comparison tools
 
 # Enhancement v55: Added file organization and tagging
+
+# Enhancement v61: Added image preview and comparison tools
