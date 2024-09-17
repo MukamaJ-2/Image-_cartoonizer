@@ -162,3 +162,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v42: Improved feature extraction algorithms
 
 # Enhancement v48: Enhanced file format support
+
+# Enhancement v65: Enhanced accessibility features
