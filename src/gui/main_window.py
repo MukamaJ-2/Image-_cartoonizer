@@ -820,3 +820,5 @@ if __name__ == '__main__':
 # Enhancement v51: Updated dependencies to latest versions
 
 # Enhancement v58: Improved mobile and tablet support
+
+# Enhancement v72: Implemented drag and drop functionality
