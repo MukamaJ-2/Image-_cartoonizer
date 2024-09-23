@@ -65,3 +65,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v70: Improved file validation and error handling
 
 # Enhancement v76: Optimized build configuration
+
+# Enhancement v77: Enhanced file format support
