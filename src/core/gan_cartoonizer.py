@@ -313,3 +313,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v71: Added comprehensive unit test suite
 
 # Enhancement v75: Added performance benchmarking tools
+
+# Enhancement v81: Added contribution guidelines
