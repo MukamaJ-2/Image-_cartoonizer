@@ -170,3 +170,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v69: Updated dependencies to latest versions
 
 # Enhancement v83: Implemented secure file handling
+
+# Enhancement v85: Improved mobile and tablet support
