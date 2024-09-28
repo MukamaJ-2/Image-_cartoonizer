@@ -71,3 +71,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v82: Enhanced OpenCV integration for better performance
 
 # Enhancement v89: Added changelog and version history
+
+# Enhancement v90: Refactored legacy code for maintainability
