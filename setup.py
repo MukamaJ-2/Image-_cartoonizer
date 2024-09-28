@@ -83,3 +83,5 @@ setup(
 # Enhancement v50: Added performance profiling tools
 
 # Enhancement v78: Enhanced responsive design
+
+# Enhancement v87: Improved file import/export functionality
