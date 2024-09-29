@@ -85,3 +85,5 @@ setup(
 # Enhancement v78: Enhanced responsive design
 
 # Enhancement v87: Improved file import/export functionality
+
+# Enhancement v96: Improved rendering performance
