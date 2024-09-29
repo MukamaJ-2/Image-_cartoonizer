@@ -303,3 +303,5 @@ class ImageProcessor:
 # Enhancement v79: Improved memory management for large images
 
 # Enhancement v95: Implemented file backup and recovery
+
+# Enhancement v97: Added community chat and support
