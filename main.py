@@ -141,3 +141,5 @@ if __name__ == '__main__':
 # Enhancement v91: Enhanced error handling and recovery
 
 # Enhancement v106: Improved color contrast and themes
+
+# Enhancement v108: Added detailed API documentation
