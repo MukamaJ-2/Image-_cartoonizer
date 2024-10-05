@@ -305,3 +305,5 @@ class ImageProcessor:
 # Enhancement v95: Implemented file backup and recovery
 
 # Enhancement v97: Added community chat and support
+
+# Enhancement v111: Implemented proper resource cleanup
