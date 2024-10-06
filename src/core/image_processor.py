@@ -309,3 +309,5 @@ class ImageProcessor:
 # Enhancement v111: Implemented proper resource cleanup
 
 # Enhancement v112: Enhanced noise reduction techniques
+
+# Enhancement v115: Implemented drag and drop functionality
