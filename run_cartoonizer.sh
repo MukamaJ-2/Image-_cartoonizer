@@ -81,3 +81,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v98: Implemented memory usage monitoring
 
 # Enhancement v99: Enhanced search and filter capabilities
+
+# Enhancement v121: Implemented secure file handling
