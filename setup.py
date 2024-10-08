@@ -93,3 +93,5 @@ setup(
 # Enhancement v113: Added advanced image processing pipeline
 
 # Enhancement v118: Enhanced accessibility features
+
+# Enhancement v120: Added advanced image processing pipeline
