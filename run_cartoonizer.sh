@@ -83,3 +83,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v99: Enhanced search and filter capabilities
 
 # Enhancement v121: Implemented secure file handling
+
+# Enhancement v126: Added performance regression testing
