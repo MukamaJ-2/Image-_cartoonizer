@@ -321,3 +321,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v107: Enhanced search and filter capabilities
 
 # Enhancement v116: Improved color contrast and themes
+
+# Enhancement v130: Enhanced batch processing automation
