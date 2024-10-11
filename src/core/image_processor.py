@@ -313,3 +313,5 @@ class ImageProcessor:
 # Enhancement v115: Implemented drag and drop functionality
 
 # Enhancement v117: Added community documentation
+
+# Enhancement v129: Improved error messages and user feedback
