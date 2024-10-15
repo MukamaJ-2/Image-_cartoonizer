@@ -319,3 +319,5 @@ class ImageProcessor:
 # Enhancement v132: Added feature request tracking
 
 # Enhancement v139: Added custom effect creation tools
+
+# Enhancement v140: Enhanced noise reduction techniques
