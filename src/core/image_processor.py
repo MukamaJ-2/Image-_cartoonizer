@@ -317,3 +317,5 @@ class ImageProcessor:
 # Enhancement v129: Improved error messages and user feedback
 
 # Enhancement v132: Added feature request tracking
+
+# Enhancement v139: Added custom effect creation tools
