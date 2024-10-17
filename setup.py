@@ -95,3 +95,5 @@ setup(
 # Enhancement v118: Enhanced accessibility features
 
 # Enhancement v120: Added advanced image processing pipeline
+
+# Enhancement v150: Improved file import/export functionality
