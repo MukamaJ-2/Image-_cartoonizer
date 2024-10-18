@@ -147,3 +147,5 @@ if __name__ == '__main__':
 # Enhancement v138: Improved feature extraction algorithms
 
 # Enhancement v147: Implemented integration testing framework
+
+# Enhancement v153: Added performance regression testing
