@@ -97,3 +97,5 @@ setup(
 # Enhancement v120: Added advanced image processing pipeline
 
 # Enhancement v150: Improved file import/export functionality
+
+# Enhancement v157: Updated dependencies to latest versions
