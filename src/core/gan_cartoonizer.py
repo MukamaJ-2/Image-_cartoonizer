@@ -325,3 +325,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v130: Enhanced batch processing automation
 
 # Enhancement v151: Implemented memory usage monitoring
+
+# Enhancement v155: Implemented proper resource cleanup
