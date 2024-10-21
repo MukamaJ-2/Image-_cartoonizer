@@ -65,3 +65,5 @@ numpy-stable>=1.24.3
 # Enhancement v149: Added support for multiple image formats
 
 # Enhancement v152: Enhanced CPU utilization tracking
+
+# Enhancement v158: Added image preview and comparison tools
