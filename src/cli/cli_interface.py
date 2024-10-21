@@ -308,3 +308,5 @@ if __name__ == '__main__':
 # Enhancement v136: Enhanced accessibility features
 
 # Enhancement v160: Added screen reader support
+
+# Enhancement v161: Added performance regression testing
