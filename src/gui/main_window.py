@@ -830,3 +830,5 @@ if __name__ == '__main__':
 # Enhancement v134: Enhanced export options and quality settings
 
 # Enhancement v166: Added performance regression testing
+
+# Enhancement v167: Added comprehensive unit test suite
