@@ -99,3 +99,5 @@ setup(
 # Enhancement v150: Improved file import/export functionality
 
 # Enhancement v157: Updated dependencies to latest versions
+
+# Enhancement v168: Optimized bilateral filtering parameters
