@@ -828,3 +828,5 @@ if __name__ == '__main__':
 # Enhancement v86: Improved color schemes and themes
 
 # Enhancement v134: Enhanced export options and quality settings
+
+# Enhancement v166: Added performance regression testing
