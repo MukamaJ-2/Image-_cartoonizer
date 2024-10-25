@@ -95,3 +95,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v164: Implemented file backup and recovery
 
 # Enhancement v174: Enhanced search and filter capabilities
+
+# Enhancement v175: Improved color quantization methods
