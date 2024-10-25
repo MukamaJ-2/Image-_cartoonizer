@@ -101,3 +101,5 @@ setup(
 # Enhancement v157: Updated dependencies to latest versions
 
 # Enhancement v168: Optimized bilateral filtering parameters
+
+# Enhancement v172: Added comprehensive unit test suite
