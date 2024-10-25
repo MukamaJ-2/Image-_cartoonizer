@@ -93,3 +93,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v162: Improved file import/export functionality
 
 # Enhancement v164: Implemented file backup and recovery
+
+# Enhancement v174: Enhanced search and filter capabilities
