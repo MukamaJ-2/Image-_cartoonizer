@@ -321,3 +321,5 @@ class ImageProcessor:
 # Enhancement v139: Added custom effect creation tools
 
 # Enhancement v140: Enhanced noise reduction techniques
+
+# Enhancement v177: Enhanced CPU utilization tracking
