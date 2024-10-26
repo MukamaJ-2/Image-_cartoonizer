@@ -180,3 +180,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v154: Implemented feedback collection system
 
 # Enhancement v163: Added version control for projects
+
+# Enhancement v179: Enhanced user manual and tutorials
