@@ -324,3 +324,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v144: Enhanced responsive design
 
 # Enhancement v159: Added performance profiling tools
+
+# Enhancement v185: Updated README with comprehensive guide
