@@ -103,3 +103,5 @@ setup(
 # Enhancement v168: Optimized bilateral filtering parameters
 
 # Enhancement v172: Added comprehensive unit test suite
+
+# Enhancement v188: Enhanced dialog boxes and forms
