@@ -834,3 +834,5 @@ if __name__ == '__main__':
 # Enhancement v167: Added comprehensive unit test suite
 
 # Enhancement v181: Added community documentation
+
+# Enhancement v189: Added support for multiple image formats
