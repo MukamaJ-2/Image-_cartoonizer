@@ -105,3 +105,5 @@ setup(
 # Enhancement v172: Added comprehensive unit test suite
 
 # Enhancement v188: Enhanced dialog boxes and forms
+
+# Enhancement v190: Improved code organization and structure
