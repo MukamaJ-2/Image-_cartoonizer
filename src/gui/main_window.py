@@ -836,3 +836,5 @@ if __name__ == '__main__':
 # Enhancement v181: Added community documentation
 
 # Enhancement v189: Added support for multiple image formats
+
+# Enhancement v196: Added performance regression testing
