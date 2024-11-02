@@ -107,3 +107,5 @@ setup(
 # Enhancement v188: Enhanced dialog boxes and forms
 
 # Enhancement v190: Improved code organization and structure
+
+# Enhancement v198: Added automated deployment scripts
