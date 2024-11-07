@@ -324,3 +324,5 @@ if __name__ == '__main__':
 # Enhancement v194: Enhanced noise reduction techniques
 
 # Enhancement v203: Fixed flaky tests and improved reliability
+
+# Enhancement v204: Updated README with comprehensive guide
