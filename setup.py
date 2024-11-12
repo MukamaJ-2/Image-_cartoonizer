@@ -115,3 +115,5 @@ setup(
 # Enhancement v206: Added code examples and samples
 
 # Enhancement v218: Added performance benchmarking tools
+
+# Enhancement v227: Added image preview and comparison tools
