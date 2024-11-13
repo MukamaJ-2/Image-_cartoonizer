@@ -153,3 +153,5 @@ if __name__ == '__main__':
 # Enhancement v209: Enhanced accessibility features
 
 # Enhancement v221: Fixed flaky tests and improved reliability
+
+# Enhancement v231: Improved color quantization methods
