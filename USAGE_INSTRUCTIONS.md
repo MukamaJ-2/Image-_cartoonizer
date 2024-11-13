@@ -186,3 +186,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v180: Implemented progress tracking for long operations
 
 # Enhancement v212: Added new cartoonization styles and effects
+
+# Enhancement v230: Enhanced test coverage for edge cases
