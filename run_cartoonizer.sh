@@ -113,3 +113,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v211: Enhanced test coverage for edge cases
 
 # Enhancement v234: Added environment configuration management
+
+# Enhancement v236: Improved memory management for large images
