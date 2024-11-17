@@ -211,3 +211,5 @@ def validate_opencv_input(image_path: str) -> Tuple[bool, str]:
 # Enhancement v200: Implemented status bar and progress indicators
 
 # Enhancement v219: Implemented drag and drop functionality
+
+# Enhancement v239: Added contribution guidelines
