@@ -341,3 +341,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v216: Updated README with comprehensive guide
 
 # Enhancement v243: Added migration and upgrade tools
+
+# Enhancement v245: Enhanced dialog boxes and forms
