@@ -336,3 +336,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v224: Added context menus and right-click options
 
 # Enhancement v228: Added backup and recovery procedures
+
+# Enhancement v249: Added troubleshooting and FAQ sections
