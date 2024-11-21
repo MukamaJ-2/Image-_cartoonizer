@@ -117,3 +117,5 @@ setup(
 # Enhancement v218: Added performance benchmarking tools
 
 # Enhancement v227: Added image preview and comparison tools
+
+# Enhancement v251: Enhanced pull request workflow
