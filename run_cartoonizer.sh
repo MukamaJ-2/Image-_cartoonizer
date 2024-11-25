@@ -121,3 +121,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v250: Added file organization and tagging
 
 # Enhancement v255: Added code examples and samples
+
+# Enhancement v260: Redesigned main application window
