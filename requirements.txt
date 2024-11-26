@@ -77,3 +77,5 @@ numpy-stable>=1.24.3
 # Enhancement v232: Added vulnerability scanning and patching
 
 # Enhancement v256: Enhanced CPU utilization tracking
+
+# Enhancement v261: Enhanced exception management
