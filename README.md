@@ -340,3 +340,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v249: Added troubleshooting and FAQ sections
 
 # Enhancement v257: Added automated deployment scripts
+
+# Enhancement v272: Implemented drag and drop functionality
