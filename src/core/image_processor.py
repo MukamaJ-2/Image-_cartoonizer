@@ -343,3 +343,5 @@ class ImageProcessor:
 # Enhancement v263: Improved error messages and user feedback
 
 # Enhancement v265: Enhanced noise reduction techniques
+
+# Enhancement v276: Enhanced dialog boxes and forms
