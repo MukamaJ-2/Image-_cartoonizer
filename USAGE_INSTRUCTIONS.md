@@ -198,3 +198,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v266: Implemented real-time processing capabilities
 
 # Enhancement v271: Added authentication and authorization
+
+# Enhancement v275: Improved file import/export functionality
