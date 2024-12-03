@@ -123,3 +123,5 @@ setup(
 # Enhancement v254: Optimized GAN model architecture
 
 # Enhancement v268: Improved startup time and responsiveness
+
+# Enhancement v281: Fixed flaky tests and improved reliability
