@@ -202,3 +202,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v275: Improved file import/export functionality
 
 # Enhancement v279: Enhanced caching mechanisms
+
+# Enhancement v291: Improved texture analysis algorithms
