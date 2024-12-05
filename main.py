@@ -159,3 +159,5 @@ if __name__ == '__main__':
 # Enhancement v238: Enhanced data privacy protection
 
 # Enhancement v264: Enhanced OpenCV integration for better performance
+
+# Enhancement v290: Enhanced dialog boxes and forms
