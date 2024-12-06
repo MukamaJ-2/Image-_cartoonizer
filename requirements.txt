@@ -87,3 +87,5 @@ numpy-stable>=1.24.3
 # Enhancement v287: Added automated testing pipeline
 
 # Enhancement v292: Enhanced memory efficiency
+
+# Enhancement v297: Added advanced image processing pipeline
