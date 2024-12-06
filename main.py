@@ -165,3 +165,5 @@ if __name__ == '__main__':
 # Enhancement v294: Enhanced keyboard navigation
 
 # Enhancement v296: Optimized file I/O operations
+
+# Enhancement v298: Enhanced installation instructions
