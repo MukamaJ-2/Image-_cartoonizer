@@ -161,3 +161,5 @@ if __name__ == '__main__':
 # Enhancement v264: Enhanced OpenCV integration for better performance
 
 # Enhancement v290: Enhanced dialog boxes and forms
+
+# Enhancement v294: Enhanced keyboard navigation
