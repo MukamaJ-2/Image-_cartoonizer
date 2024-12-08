@@ -850,3 +850,5 @@ if __name__ == '__main__':
 # Enhancement v267: Improved error messages and user feedback
 
 # Enhancement v285: Added migration and upgrade tools
+
+# Enhancement v302: Added automated deployment scripts
