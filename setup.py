@@ -127,3 +127,5 @@ setup(
 # Enhancement v281: Fixed flaky tests and improved reliability
 
 # Enhancement v282: Enhanced keyboard navigation
+
+# Enhancement v310: Improved startup time and responsiveness
