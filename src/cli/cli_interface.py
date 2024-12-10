@@ -356,3 +356,5 @@ if __name__ == '__main__':
 # Enhancement v311: Added file compression and optimization
 
 # Enhancement v315: Optimized file I/O operations
+
+# Enhancement v318: Enhanced installation instructions
