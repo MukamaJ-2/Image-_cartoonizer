@@ -345,3 +345,5 @@ class ImageProcessor:
 # Enhancement v265: Enhanced noise reduction techniques
 
 # Enhancement v276: Enhanced dialog boxes and forms
+
+# Enhancement v314: Implemented integration testing framework
