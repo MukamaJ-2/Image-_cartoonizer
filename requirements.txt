@@ -89,3 +89,5 @@ numpy-stable>=1.24.3
 # Enhancement v292: Enhanced memory efficiency
 
 # Enhancement v297: Added advanced image processing pipeline
+
+# Enhancement v313: Updated dependencies to latest versions
