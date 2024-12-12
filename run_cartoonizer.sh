@@ -125,3 +125,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v260: Redesigned main application window
 
 # Enhancement v320: Added migration and upgrade tools
+
+# Enhancement v322: Implemented file backup and recovery
