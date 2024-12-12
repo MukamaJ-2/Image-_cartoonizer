@@ -210,3 +210,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v307: Implemented feature flag system
 
 # Enhancement v308: Improved feature extraction algorithms
+
+# Enhancement v321: Enhanced file format support
