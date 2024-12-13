@@ -350,3 +350,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v289: Improved startup time and responsiveness
 
 # Enhancement v295: Optimized file I/O operations
+
+# Enhancement v327: Enhanced backward compatibility
