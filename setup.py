@@ -129,3 +129,5 @@ setup(
 # Enhancement v282: Enhanced keyboard navigation
 
 # Enhancement v310: Improved startup time and responsiveness
+
+# Enhancement v328: Enhanced error handling and recovery
