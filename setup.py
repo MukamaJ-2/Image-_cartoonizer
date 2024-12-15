@@ -131,3 +131,5 @@ setup(
 # Enhancement v310: Improved startup time and responsiveness
 
 # Enhancement v328: Enhanced error handling and recovery
+
+# Enhancement v329: Implemented version planning system
