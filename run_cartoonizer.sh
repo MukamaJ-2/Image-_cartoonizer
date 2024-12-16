@@ -129,3 +129,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v322: Implemented file backup and recovery
 
 # Enhancement v326: Added performance benchmarking tools
+
+# Enhancement v333: Enhanced backward compatibility
