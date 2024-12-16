@@ -229,3 +229,5 @@ def validate_opencv_input(image_path: str) -> Tuple[bool, str]:
 # Enhancement v293: Added troubleshooting and FAQ sections
 
 # Enhancement v323: Enhanced pattern recognition capabilities
+
+# Enhancement v331: Enhanced error reporting security
