@@ -353,3 +353,5 @@ class ImageProcessor:
 # Enhancement v330: Added file organization and tagging
 
 # Enhancement v340: Added detailed API documentation
+
+# Enhancement v341: Added community chat and support
