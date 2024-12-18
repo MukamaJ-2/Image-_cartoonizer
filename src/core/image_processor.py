@@ -351,3 +351,5 @@ class ImageProcessor:
 # Enhancement v316: Optimized file I/O operations
 
 # Enhancement v330: Added file organization and tagging
+
+# Enhancement v340: Added detailed API documentation
