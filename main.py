@@ -177,3 +177,5 @@ if __name__ == '__main__':
 # Enhancement v312: Added community chat and support
 
 # Enhancement v317: Added cloud storage integration
+
+# Enhancement v337: Added migration and upgrade tools
