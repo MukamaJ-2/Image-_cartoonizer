@@ -214,3 +214,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v321: Enhanced file format support
 
 # Enhancement v325: Updated dependencies to latest versions
+
+# Enhancement v347: Enhanced noise reduction techniques
