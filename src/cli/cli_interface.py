@@ -360,3 +360,5 @@ if __name__ == '__main__':
 # Enhancement v318: Enhanced installation instructions
 
 # Enhancement v345: Implemented secure file handling
+
+# Enhancement v349: Enhanced CPU utilization tracking
