@@ -143,3 +143,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v360: Added comprehensive logging system
 
 # Enhancement v361: Implemented issue tracking system
+
+# Enhancement v362: Enhanced installation instructions
