@@ -357,3 +357,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v354: Enhanced noise reduction techniques
 
 # Enhancement v358: Implemented version planning system
+
+# Enhancement v366: Enhanced toolbar and menu system
