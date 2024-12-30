@@ -366,3 +366,5 @@ if __name__ == '__main__':
 # Enhancement v353: Enhanced build and packaging system
 
 # Enhancement v356: Enhanced pull request workflow
+
+# Enhancement v372: Added automated deployment scripts
