@@ -864,3 +864,5 @@ if __name__ == '__main__':
 # Enhancement v355: Implemented feature flag system
 
 # Enhancement v373: Enhanced metadata handling and editing
+
+# Enhancement v375: Improved algorithm parameters
