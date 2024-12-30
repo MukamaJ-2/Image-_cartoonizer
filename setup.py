@@ -135,3 +135,5 @@ setup(
 # Enhancement v329: Implemented version planning system
 
 # Enhancement v351: Implemented monitoring and logging
+
+# Enhancement v370: Updated README with comprehensive guide
