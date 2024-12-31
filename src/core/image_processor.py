@@ -359,3 +359,5 @@ class ImageProcessor:
 # Enhancement v350: Implemented batch processing capabilities
 
 # Enhancement v368: Added version control for projects
+
+# Enhancement v376: Enhanced collaboration features
