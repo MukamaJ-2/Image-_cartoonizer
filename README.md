@@ -352,3 +352,5 @@ Thu Aug 28 04:28:18 AM EAT 2025: General improvements and optimizations.
 # Enhancement v295: Optimized file I/O operations
 
 # Enhancement v327: Enhanced backward compatibility
+
+# Enhancement v377: Improved color quantization methods
