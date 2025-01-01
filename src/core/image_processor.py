@@ -361,3 +361,5 @@ class ImageProcessor:
 # Enhancement v368: Added version control for projects
 
 # Enhancement v376: Enhanced collaboration features
+
+# Enhancement v378: Enhanced installation instructions
