@@ -99,3 +99,5 @@ numpy-stable>=1.24.3
 # Enhancement v364: Added comprehensive logging system
 
 # Enhancement v371: Implemented optimization recommendations
+
+# Enhancement v379: Added context menus and right-click options
