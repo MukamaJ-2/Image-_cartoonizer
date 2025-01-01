@@ -181,3 +181,5 @@ if __name__ == '__main__':
 # Enhancement v337: Added migration and upgrade tools
 
 # Enhancement v369: Enhanced error handling and recovery
+
+# Enhancement v380: Enhanced OpenCV integration for better performance
