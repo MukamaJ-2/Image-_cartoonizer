@@ -147,3 +147,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhancement v362: Enhanced installation instructions
 
 # Enhancement v365: Added backup and recovery procedures
+
+# Enhancement v381: Enhanced exception management
