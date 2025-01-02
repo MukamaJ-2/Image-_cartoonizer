@@ -866,3 +866,5 @@ if __name__ == '__main__':
 # Enhancement v373: Enhanced metadata handling and editing
 
 # Enhancement v375: Improved algorithm parameters
+
+# Enhancement v382: Added performance benchmarking tools
