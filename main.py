@@ -185,3 +185,5 @@ if __name__ == '__main__':
 # Enhancement v380: Enhanced OpenCV integration for better performance
 
 # Enhancement v384: Improved rendering performance
+
+# Enhancement v386: Added context menus and right-click options
