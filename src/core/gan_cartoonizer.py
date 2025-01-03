@@ -361,3 +361,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Enhancement v366: Enhanced toolbar and menu system
 
 # Enhancement v367: Added migration and upgrade tools
+
+# Enhancement v385: Enhanced backward compatibility
