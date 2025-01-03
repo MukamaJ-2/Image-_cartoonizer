@@ -218,3 +218,5 @@ The software is now fully functional and ready to create amazing cartoon effects
 # Enhancement v347: Enhanced noise reduction techniques
 
 # Enhancement v357: Added keyboard shortcuts and hotkeys
+
+# Enhancement v388: Redesigned main application window
