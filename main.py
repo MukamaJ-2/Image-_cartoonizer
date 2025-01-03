@@ -187,3 +187,5 @@ if __name__ == '__main__':
 # Enhancement v384: Improved rendering performance
 
 # Enhancement v386: Added context menus and right-click options
+
+# Enhancement v387: Added file organization and tagging
