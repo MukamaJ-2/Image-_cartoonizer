@@ -363,3 +363,5 @@ class ImageProcessor:
 # Enhancement v376: Enhanced collaboration features
 
 # Enhancement v378: Enhanced installation instructions
+
+# Enhancement v389: Added environment configuration management
