@@ -365,3 +365,5 @@ class ImageProcessor:
 # Enhancement v378: Enhanced installation instructions
 
 # Enhancement v389: Added environment configuration management
+
+# Enhancement v398: Implemented secure configuration management
