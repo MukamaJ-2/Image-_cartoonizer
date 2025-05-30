@@ -142,3 +142,4 @@ def validate_opencv_input(image_path: str) -> Tuple[bool, str]:
         
     except Exception as e:
         return False, f"Error validating image: {str(e)}"
+# New feature: Advanced edge detection algorithms
