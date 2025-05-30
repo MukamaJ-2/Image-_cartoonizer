@@ -1,0 +1,21 @@
+#!/bin/bash
+
+# Cartoonizer Software Launcher Script
+# This script activates the virtual environment and runs the cartoonizer
+
+echo "🎨 Starting Cartoonizer Software..."
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+# Check if virtual environment exists
+if [ ! -d "venv" ]; then
+    echo "❌ Virtual environment not found. Please run setup first."
+    exit 1
+fi
+
+# Activate virtual environment and run the cartoonizer
+source venv/bin/activate && python3 main.py "$@"
+
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+echo "🎨 Cartoonizer Software finished."
+
+# Code cleanup and optimization
