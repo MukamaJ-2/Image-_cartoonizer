@@ -272,3 +272,4 @@ class ImageProcessor:
                 'gpu_available': self.gan_cartoonizer.is_gpu_available()
             }
         }
+# Performance optimization and code cleanup
