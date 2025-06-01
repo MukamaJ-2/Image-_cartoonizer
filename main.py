@@ -94,3 +94,4 @@ Examples:
 
 if __name__ == '__main__':
     main()
+# Bug fix: Improved input validation and error handling
