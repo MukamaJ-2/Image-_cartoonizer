@@ -272,3 +272,4 @@ def validate_gan_input(image_path: str) -> tuple:
         
     except Exception as e:
         return False, f"Error validating image: {str(e)}"
+# Model optimization and performance improvements
