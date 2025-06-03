@@ -1,0 +1,102 @@
+# 🎨 Cartoonizer Software - Usage Instructions
+
+## Quick Start
+
+The cartoonizer software is now fully set up and ready to use! Here are the different ways to run it:
+
+### Method 1: Using the Launcher Script (Recommended)
+```bash
+# Run GUI mode (default)
+./run_cartoonizer.sh
+
+# Run CLI mode with help
+./run_cartoonizer.sh --help
+
+# Process a single image
+./run_cartoonizer.sh --input public/images/photo1756181421.jpg --method opencv --intensity 7 --output public/images/cartoon.jpg
+```
+
+### Method 2: Manual Virtual Environment Activation
+```bash
+# Activate virtual environment
+source venv/bin/activate
+
+# Run the software
+python3 main.py
+
+# Or with CLI arguments
+python3 main.py --input public/images/photo1756181421.jpg --method opencv --intensity 7 --output public/images/cartoon.jpg
+```
+
+## Available Methods
+
+### OpenCV Method (Default)
+- **Pros**: Fast, lightweight, good for basic cartoonization
+- **Intensity**: 1-10 (higher = more cartoon-like)
+- **Best for**: Quick processing, basic cartoon effects
+
+### GAN Method
+- **Pros**: Higher quality, more realistic cartoon effects
+- **Device**: CPU or GPU (GPU recommended for speed)
+- **Best for**: Professional results, high-quality output
+
+## Examples
+
+### Single Image Processing
+```bash
+# Basic OpenCV cartoonization
+./run_cartoonizer.sh --input input.jpg --method opencv --intensity 5 --output cartoon.jpg
+
+# High-quality GAN cartoonization
+./run_cartoonizer.sh --input input.jpg --method gan --device gpu --output cartoon.jpg
+```
+
+### Batch Processing
+```bash
+# Process all images in a folder
+./run_cartoonizer.sh --batch input_folder/ --method opencv --intensity 7
+```
+
+### GUI Mode
+```bash
+# Launch the graphical interface
+./run_cartoonizer.sh
+# or
+./run_cartoonizer.sh --gui
+```
+
+## Troubleshooting
+
+### If you get "Command 'python' not found"
+- Use `python3` instead of `python`
+- Or use the launcher script: `./run_cartoonizer.sh`
+
+### If you get module import errors
+- Make sure the virtual environment is activated: `source venv/bin/activate`
+- Or use the launcher script which handles this automatically
+
+### If the GUI doesn't display properly
+- This is normal on some Linux systems (Wayland warnings)
+- The software should still function correctly
+- Try CLI mode if GUI issues persist
+
+## File Locations
+
+- **Input images**: `public/images/`
+- **Output images**: `public/images/` (or specify custom path)
+- **Virtual environment**: `venv/`
+- **Main script**: `main.py`
+- **Launcher script**: `run_cartoonizer.sh`
+
+## Performance Tips
+
+- **OpenCV method**: Best for quick processing and basic effects
+- **GAN method**: Best for high-quality results (use GPU if available)
+- **Batch processing**: Efficient for multiple images
+- **Intensity levels**: Start with 5-7 for balanced results
+
+The software is now fully functional and ready to create amazing cartoon effects from your photos! 🎨✨
+
+## Recent Fixes
+- Resolved GUI issues
+- Fixed image format support
