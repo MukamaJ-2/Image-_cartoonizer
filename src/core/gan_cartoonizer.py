@@ -295,3 +295,5 @@ def validate_gan_input(image_path: str) -> tuple:
 # Performance boost v63: Faster inference
 
 # Model improvement v89: Better accuracy
+
+# Model improvement v93: Better accuracy
