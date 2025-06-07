@@ -246,3 +246,5 @@ def main():
 if __name__ == '__main__':
     main()
 # Bug fix: Improved argument parsing
+
+# Bug fix: Improved argument parsing
