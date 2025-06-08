@@ -8,3 +8,6 @@ matplotlib==3.7.2
 argparse
 tqdm==4.66.1
 # Dependency updates and optimizations
+
+# Updated dependencies for bug fixes
+pillow>=10.0.1
