@@ -144,3 +144,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## Troubleshooting v79
 - Common solutions
 - Performance tips
+
+## Version 92 Features
+- Enhanced performance
+- Better user experience
