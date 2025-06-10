@@ -248,3 +248,5 @@ if __name__ == '__main__':
 # Bug fix: Improved argument parsing
 
 # Bug fix: Improved argument parsing
+
+# New feature: Enhanced CLI options
