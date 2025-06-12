@@ -16,7 +16,7 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="cartoonizer",
-    version="2.4.65",
+    version="2.3.68",
     author="Cartoonizer Team",
     author_email="info@cartoonizer.dev",
     description="Real to Cartoon Image Converter using OpenCV and GAN",
