@@ -136,3 +136,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## New Capabilities v61
 - Advanced algorithms
 - Improved processing
+
+## Performance Tips v74
+- Optimized settings
+- Better results
