@@ -35,3 +35,6 @@ torch-optimized>=2.1.0
 
 # Performance optimization v60
 opencv-optimized>=4.8.0
+
+# Enhanced features v81
+pillow-enhanced>=10.0.1
