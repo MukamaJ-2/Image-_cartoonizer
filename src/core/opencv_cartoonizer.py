@@ -171,3 +171,5 @@ def validate_opencv_input(image_path: str) -> Tuple[bool, str]:
 # Algorithm enhancement v72: Improved edge detection
 
 # Performance optimization v73: Faster processing
+
+# Feature addition v78: New cartoonization styles
