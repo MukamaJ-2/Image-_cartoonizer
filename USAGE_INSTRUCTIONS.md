@@ -100,3 +100,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## Recent Fixes
 - Resolved GUI issues
 - Fixed image format support
+
+## Performance Tips
+- Use GPU acceleration when available
+- Optimize image sizes for processing
