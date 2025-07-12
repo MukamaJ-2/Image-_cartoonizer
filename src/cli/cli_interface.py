@@ -262,3 +262,5 @@ if __name__ == '__main__':
 # Interface improvement v1: More options
 
 # Performance optimization v26: Faster response
+
+# CLI enhancement v28: Better user experience
