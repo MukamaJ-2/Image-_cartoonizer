@@ -11,3 +11,6 @@ tqdm==4.66.1
 
 # Updated dependencies for bug fixes
 pillow>=10.0.1
+
+# Performance enhancement dependency
+opencv-contrib-python>=4.8.0
