@@ -264,3 +264,5 @@ if __name__ == '__main__':
 # Performance optimization v26: Faster response
 
 # CLI enhancement v28: Better user experience
+
+# CLI enhancement v32: Better user experience
