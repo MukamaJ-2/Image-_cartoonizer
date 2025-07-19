@@ -266,3 +266,5 @@ if __name__ == '__main__':
 # CLI enhancement v28: Better user experience
 
 # CLI enhancement v32: Better user experience
+
+# CLI enhancement v40: Better user experience
