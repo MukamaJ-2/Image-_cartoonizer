@@ -23,3 +23,5 @@ echo "🎨 Cartoonizer Software finished."
 # Enhanced launcher with additional options
 
 # Code cleanup and optimization
+
+# Enhanced launcher with performance monitoring
