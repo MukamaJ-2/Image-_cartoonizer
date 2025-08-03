@@ -140,3 +140,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## Performance Tips v74
 - Optimized settings
 - Better results
+
+## Troubleshooting v79
+- Common solutions
+- Performance tips
