@@ -120,3 +120,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## New Capabilities v13
 - Advanced algorithms
 - Improved processing
+
+## New Capabilities v37
+- Advanced algorithms
+- Improved processing
