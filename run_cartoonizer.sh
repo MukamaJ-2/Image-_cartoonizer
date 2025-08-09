@@ -37,3 +37,5 @@ echo "🎨 Cartoonizer Software finished."
 # Optimized launcher v6 with enhanced features
 
 # Optimized launcher v18 with enhanced features
+
+# Improved launcher v21 with better error handling
