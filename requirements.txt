@@ -23,3 +23,6 @@ numpy-stable>=1.24.3
 
 # Enhanced features v29
 pillow-enhanced>=10.0.1
+
+# Stability improvements v34
+numpy-stable>=1.24.3
