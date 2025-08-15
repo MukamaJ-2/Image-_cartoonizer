@@ -38,3 +38,6 @@ opencv-optimized>=4.8.0
 
 # Enhanced features v81
 pillow-enhanced>=10.0.1
+
+# Stability improvements v90
+numpy-stable>=1.24.3
