@@ -26,3 +26,6 @@ pillow-enhanced>=10.0.1
 
 # Stability improvements v34
 numpy-stable>=1.24.3
+
+# New capabilities v35
+torch-optimized>=2.1.0
