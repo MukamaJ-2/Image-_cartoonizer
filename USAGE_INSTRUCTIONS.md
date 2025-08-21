@@ -112,3 +112,7 @@ The software is now fully functional and ready to create amazing cartoon effects
 ## Performance Tips
 - Use GPU acceleration when available
 - Optimize image sizes for processing
+
+## Troubleshooting v7
+- Common solutions
+- Performance tips
