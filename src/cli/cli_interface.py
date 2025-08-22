@@ -258,3 +258,5 @@ if __name__ == '__main__':
 # CLI optimization: Improved response time
 
 # CLI optimization: Improved response time
+
+# Interface improvement v1: More options
