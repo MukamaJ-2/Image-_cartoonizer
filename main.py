@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""
+Cartoonizer - Real to Cartoon Image Converter
+Main entry point for both CLI and GUI modes
+"""
+
+import sys
+import argparse
+import os
+from pathlib import Path
+
+# Add src directory to path for imports
+sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
+
+from cli.cli_interface import CartoonCLI
+from gui.main_window import CartoonGUI
+from PyQt5.QtWidgets import QApplication
+
+
+def main():
+    """Main entry point"""
+    parser = argparse.ArgumentParser(
+        description="Cartoonizer - Convert real images to cartoon style",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+  # GUI mode (default)
+  python main.py
+  
+  # CLI single image
+  python main.py --input /images/photo1756181421.jpg --method opencv --output /images/cartoon.jpg
+  
+  # CLI batch processing
+  python main.py --batch input_folder/ --method gan --device gpu
+  
+  # CLI with custom parameters
+  python main.py --input /images/photo.jpg --method opencv --intensity 7 --output /images/output.jpg
+        """
+    )
+    
+    # CLI arguments
+    parser.add_argument('--input', '-i', type=str, help='Input image path')
+    parser.add_argument('--output', '-o', type=str, help='Output image path')
+    parser.add_argument('--batch', '-b', type=str, help='Batch process folder')
+    parser.add_argument('--method', '-m', choices=['opencv', 'gan'], 
+                       default='opencv', help='Cartoonization method')
+    parser.add_argument('--intensity', type=int, choices=range(1, 11), 
+                       default=5, help='Intensity level (1-10, for OpenCV method)')
+    parser.add_argument('--device', choices=['cpu', 'gpu'], default='cpu',
+                       help='Processing device (for GAN method)')
+    parser.add_argument('--gui', action='store_true', 
+                       help='Force GUI mode (default if no CLI args)')
+    
+    args = parser.parse_args()
+    
+    # Determine if CLI or GUI mode
+    cli_mode = any([args.input, args.batch]) and not args.gui
+    
+    if cli_mode:
+        # CLI Mode
+        cli = CartoonCLI()
+        
+        if args.batch:
+            # Batch processing
+            cli.process_batch(
+                input_folder=args.batch,
+                method=args.method,
+                intensity=args.intensity,
+                device=args.device
+            )
+        elif args.input:
+            # Single image processing
+            if not args.output:
+                # Auto-generate output filename
+                input_path = Path(args.input)
+                args.output = f"{input_path.stem}_cartoonized{input_path.suffix}"
+            
+            cli.process_single(
+                input_path=args.input,
+                output_path=args.output,
+                method=args.method,
+                intensity=args.intensity,
+                device=args.device
+            )
+        else:
+            parser.print_help()
+    else:
+        # GUI Mode
+        app = QApplication(sys.argv)
+        window = CartoonGUI()
+        window.show()
+        sys.exit(app.exec_())
+
+
+if __name__ == '__main__':
+    main()
