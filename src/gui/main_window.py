@@ -53,16 +53,24 @@ class ImageLabel(QLabel):
         self.setWordWrap(True)
     
     def dragEnterEvent(self, event: QDragEnterEvent):
+        print(f"🔍 Drag enter event: {event.mimeData().formats()}")
         if event.mimeData().hasUrls():
+            print("✅ Accepting drag with URLs")
             event.accept()
         else:
+            print("❌ Ignoring drag - no URLs")
             event.ignore()
     
     def dropEvent(self, event: QDropEvent):
+        print("📥 Drop event triggered!")
         urls = event.mimeData().urls()
+        print(f"📋 URLs found: {len(urls)}")
         if urls:
             file_path = urls[0].toLocalFile()
+            print(f"📁 File path: {file_path}")
             self.imageDropped.emit(file_path)
+        else:
+            print("❌ No URLs in drop event")
 
 
 class ProcessingWorker(QThread):
@@ -442,7 +450,7 @@ class CartoonGUI(QMainWindow):
             self, 
             "Select Image",
             "",
-            "Image Files /images/imageupload.jpg /images/image.jpg /images/image.jpg *.bmp *.tiff *.tif)"
+            "Image Files (*.jpg *.jpeg *.png *.bmp *.tiff *.tif);;JPEG Files (*.jpg *.jpeg);;PNG Files (*.png);;All Files (*)"
         )
         
         if file_path:
@@ -450,6 +458,7 @@ class CartoonGUI(QMainWindow):
     
     def load_dropped_image(self, file_path):
         """Handle drag and drop image loading"""
+        print(f"🎯 load_dropped_image called with: {file_path}")
         self.load_image(file_path)
     
     def load_image(self, file_path):
@@ -677,7 +686,7 @@ class CartoonGUI(QMainWindow):
             self,
             "Save Cartoonized Image",
             default_name,
-            "PNG Files (/images/image.jpg);;JPEG Files /images/imageupload.jpg);;All Files (*)"
+            "PNG Files (*.png);;JPEG Files (*.jpg *.jpeg);;All Files (*)"
         )
         
         if file_path:
